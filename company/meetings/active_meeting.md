@@ -1,18 +1,28 @@
-# PROJECT_MAP — Midnight Movers
-Cập nhật lần cuối: Khởi tạo dự án (Chưa có code)
+# ACTIVE MEETING — Midnight Movers
+Trạng thái: Không có cuộc họp nào đang diễn ra
 
-## Kiến trúc hiện tại
-- `src/shared/Configs/`: (Trống)
-- `src/shared/Net/`: (Trống)
-- `src/shared/Utils/`: (Trống)
-- `src/server/Services/`: (Trống)
-- `src/server/Modules/`: (Trống)
-- `src/client/Controllers/`: (Trống)
-- `tests/`: (Trống)
+- **Ngày:**
+- **Chủ đề:**
+- **Câu hỏi cần chốt:**
+- **Dữ liệu liên quan:**
 
-## Danh sách RemoteEvents / RemoteFunctions đang hoạt động
-- (Chưa có)
+## Vòng 1 — Ý kiến từng phòng ban (tối đa 150–200 từ mỗi phát biểu)
+### CPO
+### CTO
+### Dev
+### QA
+### CMO
 
-## Ghi chú phụ thuộc & Quyết định đã chốt
-- Lưu dữ liệu người chơi: dự kiến dùng ProfileStore (sẽ xác minh cấu trúc trước khi tích hợp).
-- Class Giám Định Viên = `Class_Appraiser`; Quái Kẻ Phê Bình = `Entity_Critic`.
+## Vòng 2 — Phản biện (mỗi phòng ban nêu ít nhất 1 rủi ro cụ thể; `[VETO-SECURITY]` / `[VETO-PERF]` nếu có)
+### CPO
+### CTO
+### Dev
+### QA
+### CMO
+
+## Vòng 3 — Chốt biên bản
+- **Đồng thuận đạt được (tối đa 3 dòng):**
+- **Điểm xung đột cần CEO chọn (Phương án A / B + ưu & nhược):**
+- **Dòng ghi vào `DECISIONS.md`:**
+- **Ticket thêm vào `BACKLOG.md`:**
+- **Phòng ban nhận việc đầu tiên:**
